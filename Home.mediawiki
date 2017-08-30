@@ -1,0 +1,7 @@
+Fork of the [Igandx fork https://github.com/lgandx/Responder] of the original [Spiderlabs https://github.com/SpiderLabs] responder.py
+
+Needs to run with ''su'' privileges, which on a sane system means running as ''sudo''.
+Command options:
+:-I  - interface to work with, "ALL" for (unsurprisingly) all available network interfaces.
+:-v  - verbosity increase.
+:    - change the NTLMv2 challenge.
